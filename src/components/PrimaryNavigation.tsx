@@ -3,8 +3,20 @@ import viteLogo from "../assets/vite.svg";
 function PrimaryNavigation() {
   return (
     <nav className="navbar bg-primary" data-bs-theme="dark">
-      <div className="d-flex px-3">
-        <a className="navbar-brand" href="#">
+      <div className="d-flex justify-content-between px-3 w-100">
+        <div>
+          <a href="#">
+            <img
+              src={viteLogo}
+              className="vite"
+              alt="Vite logo"
+              width="30"
+              height="24"
+            />
+          </a>
+        </div>
+
+        <div>
           <img
             src={viteLogo}
             className="vite"
@@ -12,7 +24,7 @@ function PrimaryNavigation() {
             width="30"
             height="24"
           />
-        </a>
+        </div>
       </div>
     </nav>
   );
